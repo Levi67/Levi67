@@ -18,12 +18,6 @@ Discord: `levi68_.`
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-0E150F?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0E150F?style=flat-square)
 
-### Project
-
-<a href="https://github.com/Levi67/Arch-Dots">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Levi67&repo=Arch-Dots&bg_color=0E150F&title_color=BEC6AF&text_color=BEC6AF&icon_color=727965&hide_border=true&border_radius=12" alt="Arch-Dots" />
-</a>
-
 ### Languages
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Levi67&layout=compact&langs_count=6&bg_color=0E150F&title_color=BEC6AF&text_color=BEC6AF&hide_border=true&border_radius=12&hide_title=true" alt="Top languages" />
