@@ -18,6 +18,13 @@ Discord: `levi68_.`
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-0E150F?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0E150F?style=flat-square)
 
+### Open source
+
+- [ALVI](https://github.com/Levi67/ALVI): sorting algorithms animated as bar charts in the terminal (Python)
+- [Arch-Dots](https://github.com/Levi67/Arch-Dots): my Hyprland, Quickshell, kitty, fish and Neovim setup
+- [cava #817](https://github.com/karlstav/cava/pull/817): optional peaks for the terminal outputs
+- [waypaper #314](https://github.com/anufrievroman/waypaper/pull/314): transparent placeholder for failed image previews
+
 ### Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Levi67&layout=compact&langs_count=6&bg_color=0E150F&title_color=BEC6AF&text_color=BEC6AF&hide_border=true&border_radius=12&hide_title=true" alt="Top languages" />
+<a href="https://github.com/Levi67?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Levi67&layout=compact&langs_count=6&bg_color=0E150F&title_color=BEC6AF&text_color=BEC6AF&hide_border=true&border_radius=12&hide_title=true&cache_seconds=86400" width="300" alt="Top languages (card did not load, see my repositories)" /></a>
